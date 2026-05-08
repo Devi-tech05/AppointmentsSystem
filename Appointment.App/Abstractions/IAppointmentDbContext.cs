@@ -1,4 +1,4 @@
-using Appointment.Domain;
+using Appointments.Domain;
 using Microsoft.EntityFrameworkCore;
 
 namespace Appointments.App.Abstractions;

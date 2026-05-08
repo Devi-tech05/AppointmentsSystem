@@ -1,9 +1,9 @@
-using Appointment.Domain;
+using Appointments.Domain;
 using Appointments.App.Abstractions;
 using MassTransit;
 using Microsoft.EntityFrameworkCore;
 
-namespace Appointment.Api.Persistence;
+namespace Appointments.Api.Persistence;
 
 public class AppointmentContext : DbContext, IAppointmentDbContext
 {

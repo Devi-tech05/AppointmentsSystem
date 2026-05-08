@@ -1,4 +1,4 @@
-﻿namespace Appointment.App
+﻿namespace Appointments.App
 {
     internal class Program
     {

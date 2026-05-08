@@ -1,7 +1,9 @@
 <Solution>
   <Folder Name="/Appointment/">
-    <Project Path="Appointment.Api/Appointment.Api.csproj" />
-    <Project Path="Appointment.App/Appointment.App.csproj" Id="d6287644-c22b-4581-995a-34115e7ac1d6" />
-    <Project Path="Appointment.Domain/Appointment.Domain.csproj" Id="6a88ca67-a17e-4416-9d3d-9eb51ec36ec4" />
+    <Project Path="Appointment.Api/Appointments.Api.csproj" />
+    <Project Path="Appointment.App/Appointments.App.csproj" Id="d6287644-c22b-4581-995a-34115e7ac1d6" />
+    <Project Path="Appointment.Domain/Appointments.Domain.csproj" Id="6a88ca67-a17e-4416-9d3d-9eb51ec36ec4" />
   </Folder>
+  <Project Path="Doctor.Api/Doctors.Api.csproj" Id="cdd051cc-717c-4249-b9f5-9063f95d28e1" />
+  <Project Path="Document.Service/Documents.Service.csproj" Id="855cfc67-92f1-4790-a161-7f057687a6d6" />
 </Solution>

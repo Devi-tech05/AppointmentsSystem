@@ -36,8 +36,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Appointment.App\Appointment.App.csproj" />
-    <ProjectReference Include="..\Appointment.Domain\Appointment.Domain.csproj" />
+    <ProjectReference Include="..\Appointment.App\Appointments.App.csproj" />
+    <ProjectReference Include="..\Appointment.Domain\Appointments.Domain.csproj" />
   </ItemGroup>
 
 </Project>

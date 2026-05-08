@@ -1,7 +1,7 @@
-using Appointment.App.Abstractions;
-using Appointment.App.Dtos;
+using Appointments.App.Abstractions;
+using Appointments.App.Dtos;
 
-namespace Appointment.Api.Services;
+namespace Appointments.Api.Services;
 
 public class PatientsApiClient : IPatientsApiClient
 {

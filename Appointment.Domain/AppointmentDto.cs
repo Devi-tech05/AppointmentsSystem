@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace Appointment.Domain;
+namespace Appointments.Domain;
 
 [Owned]
 public record TimeSlot(DateTime Start, DateTime End);

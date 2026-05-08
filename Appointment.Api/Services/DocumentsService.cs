@@ -1,9 +1,9 @@
-using Appointment.App.Abstractions;
-using Appointment.App.Dtos;
+using Appointments.App.Abstractions;
+using Appointments.App.Dtos;
 using Documents.Service.Protos;
 using Grpc.Net.Client;
 
-namespace Appointment.Api.Services;
+namespace Appointments.Api.Services;
 
 public class DocumentsService : IDocumentService
 {

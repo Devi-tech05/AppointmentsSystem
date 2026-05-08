@@ -1,6 +1,6 @@
 using MediatR;
 
-namespace Appointment.Domain.Events;
+namespace Appointments.Domain.Events;
 
 public class AppointmentCreatedEvent : INotification
 {

@@ -1,9 +1,9 @@
 using System.Collections.Concurrent;
-using Appointment.App.Abstractions;
-using Appointment.App.Messages;
+using Appointments.App.Abstractions;
+using Appointments.App.Messages;
 using MassTransit;
 
-namespace Appointment.Api.Consumers;
+namespace Appointments.Api.Consumers;
 
 public class AppointmentCreatedConsumer(
     IEmailService _emailService,
