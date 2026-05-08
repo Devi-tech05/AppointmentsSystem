@@ -40,4 +40,8 @@
     <ProjectReference Include="..\Appointment.Domain\Appointments.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Protobuf Include="..\Document.Service\Protos\documents.proto" GrpcServices="Client" Link="Protos\documents.proto" />
+  </ItemGroup>
+
 </Project>

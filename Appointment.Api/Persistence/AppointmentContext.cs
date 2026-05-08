@@ -12,7 +12,7 @@ public class AppointmentContext : DbContext, IAppointmentDbContext
     {
     }
 
-    public DbSet<AppointmentDto> Appointments { get; set; }
+    public DbSet<Appointment> Appointments { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

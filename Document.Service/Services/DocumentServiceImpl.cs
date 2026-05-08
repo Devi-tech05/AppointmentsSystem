@@ -1,9 +1,9 @@
-﻿using Documents.Service.Protos;
+﻿using DocumentService.Protos;
 using Grpc.Core;
 
-namespace Documents.Service.Services
+namespace DocumentService.Services
 {
-    public class DocumentServiceImpl : DocumentService.DocumentServiceBase
+    public class DocumentServiceImpl : Documents.DocumentsBase
     {
         // Simulating a data store
         private static readonly List<Document> Documents = new List<Document>

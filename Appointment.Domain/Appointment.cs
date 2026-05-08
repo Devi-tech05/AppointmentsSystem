@@ -8,7 +8,7 @@ public record TimeSlot(DateTime Start, DateTime End);
 [Owned]
 public record Location(string RoomNumber, string Building);
 
-public class AppointmentDto
+public class Appointment
 {
     public Guid AppointmentId { get; set; }
     public Guid PatientId { get; set; }

@@ -1,8 +1,8 @@
 syntax = "proto3";
-option csharp_namespace = "Documents.Service.Protos";
+option csharp_namespace = "DocumentService.Protos";
 package DocumentSearch;
 
-service DocumentService {
+service Documents {
 	rpc GetAll (PatientId) returns (DocumentList);
 	rpc Get (DocumentId) returns (Document);
 }

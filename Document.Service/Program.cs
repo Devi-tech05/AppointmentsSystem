@@ -1,6 +1,6 @@
-using Document.Service.Services;
+using DocumentService.Services;
 
-namespace Document.Service
+namespace DocumentService
 {
     public class Program
     {
@@ -14,7 +14,7 @@ namespace Document.Service
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
-            app.MapGrpcService<GreeterService>();
+            app.MapGrpcService<DocumentServiceImpl>();
             app.MapGet("/", () => "Communication with gRPC endpoints must be made through a gRPC client. To learn how to create a client, visit: https://go.microsoft.com/fwlink/?linkid=2086909");
 
             app.Run();

@@ -1,6 +1,6 @@
 using Appointments.App.Abstractions;
 using Appointments.App.Dtos;
-using Documents.Service.Protos;
+using DocumentService.Protos;
 using Grpc.Net.Client;
 
 namespace Appointments.Api.Services;
@@ -17,7 +17,7 @@ public class DocumentsService : IDocumentService
     public async Task<DocumentListDto> GetAllForPatientAsync(Guid patientId, CancellationToken cancellationToken = default)
     {
         using var channel = GrpcChannel.ForAddress(_endpoint);
-        var grpcClient = new DocumentService.DocumentServiceClient(channel);
+        var grpcClient = new Documents.DocumentsClient(channel);
 
         var documents = await grpcClient.GetAllAsync(
             new PatientId { Id = patientId.ToString() },
