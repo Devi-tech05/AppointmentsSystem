@@ -1,10 +1,10 @@
-using Appointments.Domain;
+using Appointment.Domain;
 using Microsoft.EntityFrameworkCore;
 
 namespace Appointments.App.Abstractions;
 
 public interface IAppointmentDbContext
 {
-    DbSet<Appointment> Appointments { get; }
+    DbSet<AppointmentDto> Appointments { get; }
     Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
 }

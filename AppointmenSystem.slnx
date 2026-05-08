@@ -1,4 +1,7 @@
 <Solution>
-  <Project Path="Appointment.Api/Appointment.Api.csproj" />
-  <Project Path="Appointment.App/Appointment.App.csproj" />
+  <Folder Name="/Appointment/">
+    <Project Path="Appointment.Api/Appointment.Api.csproj" />
+    <Project Path="Appointment.App/Appointment.App.csproj" Id="d6287644-c22b-4581-995a-34115e7ac1d6" />
+    <Project Path="Appointment.Domain/Appointment.Domain.csproj" Id="6a88ca67-a17e-4416-9d3d-9eb51ec36ec4" />
+  </Folder>
 </Solution>

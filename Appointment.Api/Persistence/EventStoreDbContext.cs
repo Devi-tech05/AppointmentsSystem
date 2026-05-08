@@ -1,8 +1,8 @@
-using Appointments.App.Abstractions;
-using Appointments.App.Persistence;
+using Appointment.App.Abstractions;
+using Appointment.App.Persistence;
 using Microsoft.EntityFrameworkCore;
 
-namespace Appointments.Api.Persistence;
+namespace Appointment.Api.Persistence;
 
 public class EventStoreDbContext(DbContextOptions<EventStoreDbContext> options)
     : DbContext(options), IEventStoreDbContext

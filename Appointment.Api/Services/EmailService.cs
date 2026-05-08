@@ -1,8 +1,8 @@
-using Appointments.App.Abstractions;
+using Appointment.App.Abstractions;
 using MailKit.Net.Smtp;
 using MimeKit;
 
-namespace Appointments.Api.Services;
+namespace Appointment.Api.Services;
 
 public class EmailService : IEmailService
 {

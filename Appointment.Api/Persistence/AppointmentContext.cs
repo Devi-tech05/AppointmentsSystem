@@ -1,9 +1,9 @@
+using Appointment.Domain;
 using Appointments.App.Abstractions;
-using Appointments.Domain;
 using MassTransit;
 using Microsoft.EntityFrameworkCore;
 
-namespace Appointments.Api.Persistence;
+namespace Appointment.Api.Persistence;
 
 public class AppointmentContext : DbContext, IAppointmentDbContext
 {
@@ -12,7 +12,7 @@ public class AppointmentContext : DbContext, IAppointmentDbContext
     {
     }
 
-    public DbSet<Appointment> Appointments { get; set; }
+    public DbSet<AppointmentDto> Appointments { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

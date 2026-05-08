@@ -1,3 +1,8 @@
+using Appointment.Api.Consumers;
+using Appointment.Api.Persistence;
+using Appointment.Api.Services;
+using Appointment.App.Abstractions;
+using Appointment.App.Commands;
 using MassTransit;
 using Microsoft.EntityFrameworkCore;
 

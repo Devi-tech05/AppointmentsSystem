@@ -1,11 +1,11 @@
-using Appointments.App.Commands;
-using Appointments.App.Dtos;
-using Appointments.App.Queries;
-using Appointments.Domain;
+using Appointment.App.Commands;
+using Appointment.App.Dtos;
+using Appointment.App.Queries;
+using Appointment.Domain;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Appointments.Api.Controllers;
+namespace Appointment.Api.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
