@@ -1,0 +1,56 @@
+@page "/dashboard/{PatientId:guid}"
+@inject PatientServiceClient PatientService
+
+<h3>Patient Dashboard</h3>
+
+@if (isLoading)
+{
+    <p>Loading data...</p>
+}
+else if (!string.IsNullOrWhiteSpace(errorMessage))
+{
+    <p>@errorMessage</p>
+}
+else if (patient is null)
+{
+    <p>Patient not found.</p>
+}
+else
+{
+    <div>
+        <h4>Patient Full Name</h4>
+        <p>@patient.FirstName @patient.LastName</p>
+
+        <h4>Patient Profile</h4>
+        <p><strong>Gender:</strong> @patient.Gender</p>
+        <p><strong>Email:</strong> @patient.Email</p>
+        <p><strong>Contact:</strong> @patient.ContactNumber</p>
+    </div>
+}
+
+@code {
+    [Parameter]
+    public Guid PatientId { get; set; }
+
+    private Patient? patient;
+    private bool isLoading = true;
+    private string? errorMessage;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        try
+        {
+            isLoading = true;
+            errorMessage = null;
+            patient = await PatientService.GetPatientAsync(PatientId);
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.Message;
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+}

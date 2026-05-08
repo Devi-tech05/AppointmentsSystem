@@ -7,5 +7,8 @@
   <Project Path="AggregatorService/AggregatorService.csproj" Id="192e21ce-6c2a-43f1-9519-3d6744c05202" />
   <Project Path="Doctor.Api/Doctors.Api.csproj" Id="cdd051cc-717c-4249-b9f5-9063f95d28e1" />
   <Project Path="Document.Service/DocumentService.csproj" Id="855cfc67-92f1-4790-a161-7f057687a6d6" />
+  <Project Path="HealthcareDashboard/HealthcareDashboard.csproj" Id="ff29d999-316c-4809-bbef-17d3a1f6e0a3" />
   <Project Path="Patients.Api/Patients.Api.csproj" Id="fc028dee-e41f-4034-94e8-dfd747dcc191" />
+  <Project Path="Payments.Api/Payments.Api.csproj" />
+  <Project Path="Shared/Shared.csproj" />
 </Solution>
